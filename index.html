@@ -547,7 +547,7 @@
         <h3>Write <span class="accent">to me</span></h3>
         <p><strong>I read every message</strong> that comes in for me, with my parents’ help. Tell me who you are and how you’d like to be my partner, and I’ll be so grateful you believe in my dream.</p>
       </div>
-      <form class="contact-form" id="contactForm" action="mailto:theuvas@muse.ai" method="post" enctype="text/plain">
+      <form class="contact-form" id="contactForm" action="mailto:sales@sanasanaofficial.com" method="post" enctype="text/plain">
         <div class="form-row">
           <div class="field">
             <label for="contactName">Your name</label>
@@ -652,8 +652,9 @@
       var body = 'Name: ' + name + '\n' +
                  'Email: ' + email + '\n\n' +
                  'Message:\n' + message;
-      window.location.href = 'mailto:theuvas@muse.ai' +
-        '?subject=' + encodeURIComponent(subject) +
+      window.location.href = 'mailto:sales@sanasanaofficial.com' +
+        '?cc=hello@theuvas.com' +
+        '&subject=' + encodeURIComponent(subject) +
         '&body=' + encodeURIComponent(body);
     });
   }
